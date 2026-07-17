@@ -1,3 +1,7 @@
 print("Main Branch")
 print("Feature Branch")
 print("Main Update")
+print("Rebase Training")
+print("Step 1")
+print("Step 2")
+print("Step 3")
