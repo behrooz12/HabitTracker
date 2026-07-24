@@ -25,3 +25,4 @@ A Python application for tracking daily habits and visualizing progress.
 ## Author
 
 Behrooz Mohammadian
+Learning Git Session 10
